@@ -1,0 +1,5 @@
+issue,diagnostic_step,resolution
+VPN will not connect,Confirm the user has internet access,Restart the VPN client and verify credentials
+MFA prompt does not appear,Check phone notification settings,Have the user open the authenticator app manually
+VPN connects but apps fail,Check split tunnel and DNS settings,Flush DNS and reconnect VPN
+Repeated VPN failure,Review account lockout and device compliance,Escalate to IT security if suspicious activity appears

@@ -1,0 +1,13 @@
+New Hire Onboarding Checklist
+
+Before day one:
+- Create the employee account.
+- Prepare the laptop.
+- Assign required training.
+- Confirm the manager has submitted system access needs.
+
+During week one:
+- Review security basics.
+- Confirm VPN access.
+- Confirm email and calendar access.
+- Verify the new hire can access the knowledge base.
