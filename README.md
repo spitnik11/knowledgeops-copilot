@@ -20,7 +20,7 @@ This version is intentionally focused on the program only. Blog, GitHub Pages, a
 Unzip this folder to your Desktop so the path looks like this:
 
 ```powershell
-C:\Users\losth\Desktop\KnowledgeOps-Copilot
+C:\Users\"youruser"\Desktop\KnowledgeOps-Copilot
 ```
 
 Then open PowerShell and run:
@@ -81,44 +81,3 @@ Run it with:
 ```powershell
 .\4_run_tests.ps1
 ```
-
-## Simplified file tree
-
-```text
-KnowledgeOps-Copilot/
-  README.md
-  requirements.txt
-  main.py
-  1_setup_venv.ps1
-  2_run_app.ps1
-  3_build_exe.ps1
-  4_run_tests.ps1
-  src/
-    knowledgeops_app/
-      __init__.py
-      config.py
-      document_loader.py
-      freshness.py
-      gui.py
-      logging_utils.py
-      search_engine.py
-  sample_docs/
-    access-policy.md
-    onboarding-checklist.txt
-    password-reset-sop.txt
-    vpn-troubleshooting.csv
-  output/
-    .gitkeep
-  tests/
-    test_search_engine.py
-```
-
-## Notes for future versions
-
-Good next upgrades after this works:
-
-1. Add OpenAI API or local LLM support as an optional answer-generation layer.
-2. Add a settings screen for confidence threshold and stale-document age.
-3. Add duplicate document review in the GUI.
-4. Add exportable reports for stale docs and repeated questions.
-5. Add screenshots and a case-study blog post once the program is stable.
